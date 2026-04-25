@@ -1,0 +1,12 @@
+
+******** /Game/Character/Cat/Texture/export/Cat_Body_AO.uasset:  Texture2D'Cat_Body_AO' ********
+
+ERROR: Integer zero divide (C0000094) at umodel_64.exe+0x23E08
+SerializeCompressed <- FPakFile::Serialize: file=/Game/Character/Cat/Texture/export/Cat_Body_AO.ubulk <- FByteBulkData::SerializeDataChunk <- FByteBulkData::SerializeData <- FByteBulkData::SerializeData(UObject*) <- UTexture2D::LoadBulkTexture: File=none Mip=0 <- UTexture2D::GetTextureData: Cat_Body_AO <- Upload2D: Texture2D'Cat_Body_AO' <- UTexture2D::Bind <- UUnrealMaterial::SetMaterial: Cat_Body_AO <- CUmodelApp::Draw3D: Obj=Texture2D'Cat_Body_AO' <- CApplication::Display <- VisualizerLoop <- Main: umodel_build=1590
+
+
+******** /Game/Character/Cat/Texture/export/Cat_Body_AO.uasset:  Texture2D'Cat_Body_AO' ********
+
+ERROR: Integer zero divide (C0000094) at umodel_64.exe+0x23E08
+SerializeCompressed <- FPakFile::Serialize: file=/Game/Character/Cat/Texture/export/Cat_Body_AO.ubulk <- FByteBulkData::SerializeDataChunk <- FByteBulkData::SerializeData <- FByteBulkData::SerializeData(UObject*) <- UTexture2D::LoadBulkTexture: File=none Mip=0 <- UTexture2D::GetTextureData: Cat_Body_AO <- Upload2D: Texture2D'Cat_Body_AO' <- UTexture2D::Bind <- UUnrealMaterial::SetMaterial: Cat_Body_AO <- CUmodelApp::Draw3D: Obj=Texture2D'Cat_Body_AO' <- CApplication::Display <- VisualizerLoop <- Main: umodel_build=1590
+
